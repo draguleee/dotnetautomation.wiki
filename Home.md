@@ -5,7 +5,7 @@
 | 1 | [Course 01 - VS Community, C# Basics, Git](https://github.com/draguleee/dotnetautomation/wiki/01.-Course-01) |
 | 2 | [Course Two - Keywords, Data Types, Operators, Decision Making, Loops, UML](https://github.com/draguleee/dotnetautomation/wiki/02.-Course-02) |
 | 3 | [Course Three - Debugging, Inheritance, Polymorphism](https://github.com/draguleee/dotnetautomation/wiki/03.-Course-03) |
-| 4 | [Course Four - Abstract Classes and Interfaces - TBD]() |
+| 4 | [Course Four - Abstract Classes and Interfaces](https://github.com/draguleee/dotnetautomation/wiki/04.-Course-04) |
 | 5 | [Course Five - Exceptions, Access Modifiers, Static Members - TBD]() |
 | 6 | [Course Six - Defaults, Methods, Arrays & Lists, For & Foreach, XPaths - TBD]() |
 | 7 | [Course Seven - Writing Test Cases - TBD]() |
