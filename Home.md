@@ -10,8 +10,8 @@
 | 6 | [Course 06 - Defaults, Methods, Arrays & Lists, For & Foreach, XPaths](https://github.com/draguleee/dotnetautomation/wiki/06.-Course-06) |
 | 7 | [Course 07 - Writing Test Cases](https://github.com/draguleee/dotnetautomation/wiki/07.-Course-07) |
 | 8 | [Course 08 - Class Library, Selenium WebDriver, Locators](https://github.com/draguleee/dotnetautomation/wiki/08.-Course-08) |
-| 9 | [Course 09 - User Interactions - TBD]() |
-| 10 | [Course 10- Multi-Project Solutions, Waits, Browser Navigations](https://github.com/draguleee/dotnetautomation/wiki/10.-Course-10) | 
+| 9 | [Course 09 - User Interactions](https://github.com/draguleee/dotnetautomation/wiki/09.-Course-09) |
+| 10 | [Course 10 - Multi-Project Solutions, Waits, Browser Navigations](https://github.com/draguleee/dotnetautomation/wiki/10.-Course-10) | 
 | 11 | [Course Eleven - Page Object Model (POM) - TBD]() |
 | 12 | [Course Twelve - RESX Files, Windows & Frames Handle, Docs - TBD]() |
 | 13 | [Course Thirteen - Reports, Screenshots, Custom Actions & Asserts]() |
