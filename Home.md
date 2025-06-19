@@ -14,5 +14,5 @@
 | 10 | [Course 10 - Multi-Project Solutions, Waits, Browser Navigations](https://github.com/draguleee/dotnetautomation/wiki/10.-Course-10) | 
 | 11 | [Course 11 - Page Object Model (POM)](https://github.com/draguleee/dotnetautomation/wiki/11.-Course-11) |
 | 12 | [Course 12 - RESX Files, Windows & Frames Handle, Docs](https://github.com/draguleee/dotnetautomation/wiki/12.-Course-12) |
-| 13 | [Course Thirteen - Reports, Screenshots, Custom Actions & Asserts]() |
+| 13 | [Course 13 - Reports, Screenshots, Custom Actions & Asserts](https://github.com/draguleee/dotnetautomation/wiki/13.-Course-13) |
 | 14 | [Course Fourteen - Git, Drivers, App.config - TBD]() |
