@@ -6,9 +6,9 @@
 | 2 | [Course 02 - Keywords, Types, Operators, Decision Making, Loops, UML](https://github.com/draguleee/dotnetautomation/wiki/02.-Course-02) |
 | 3 | [Course 03 - Debugging, Inheritance, Polymorphism](https://github.com/draguleee/dotnetautomation/wiki/03.-Course-03) |
 | 4 | [Course 04 - Abstract Classes and Interfaces](https://github.com/draguleee/dotnetautomation/wiki/04.-Course-04) |
-| 5 | [Course Five - Exceptions, Access Modifiers, Static Members](https://github.com/draguleee/dotnetautomation/wiki/05.-Course-05) |
-| 6 | [Course Six - Defaults, Methods, Arrays & Lists, For & Foreach, XPaths](https://github.com/draguleee/dotnetautomation/wiki/06.-Course-06) |
-| 7 | [Course Seven - Writing Test Cases](https://github.com/draguleee/dotnetautomation/wiki/07.-Course-07) |
+| 5 | [Course 05 - Exceptions, Access Modifiers, Static Members](https://github.com/draguleee/dotnetautomation/wiki/05.-Course-05) |
+| 6 | [Course 06 - Defaults, Methods, Arrays & Lists, For & Foreach, XPaths](https://github.com/draguleee/dotnetautomation/wiki/06.-Course-06) |
+| 7 | [Course 07 - Writing Test Cases](https://github.com/draguleee/dotnetautomation/wiki/07.-Course-07) |
 | 8 | [Course Eight - Class Library, Selenium WebDriver, Locators - TBD]() |
 | 9 | [Course Nine - User Interactions - TBD]() |
 | 10 | [Course Ten - Multi-Project Solutions, Waits, Browser Navigations - TBD]() | 
